@@ -1,1 +1,13 @@
-Welcome to the FastProject wiki!
+# Welcome to the FastProject wiki!
+
+This is the home for all FastProject documentation.
+
+## Covered Here
+- Install Instructions
+- How to run FastProject on your data
+    - Input file formats
+    - Command-line options
+    - Output files
+- How to extend FastProject
+    - Adding a new projection method
+    - Adding a new gene-filter scheme
