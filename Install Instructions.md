@@ -1,4 +1,4 @@
-# Installing the easy way
+## Installing the easy way
 
 FastProject is written in Python 2.7 and has a few dependencies.  To simplify the install process, we have created an install file for each platform that will take care of everything.
 
@@ -10,6 +10,7 @@ On Linux or OSX, download the install file and place it in the directory where y
 
     bash FP_OSX_Install.sh
 or
+
     bash FP_Unix_Install.sh
 
 depnding on which installer you downloaded.
@@ -19,9 +20,10 @@ On Windows, download the install file and place it in the directory where you wa
 *Note:  Installation downloads necessary files from the internet.  An internet connection is required.*
 *Note:  The installer will create a new folder, FastProject, in the directory where it is run.  So if you want to install in ~/Applications/FastProject for example, place the file in ~/Applications and run it.*
 
-# Installing FastProject with an existing Python install
+## Installing FastProject with an existing Python install
 
 The scripts above are provided for convenience.  In detail, this is what they do:
+
 1. Download the Miniconda utility from Continuum
 2. Create a new Python2 install in the $INSTALL_DIR/FastProject directory
 3. Use conda to install dependences (numpy, scripy, scikit-learn, pandas, matplotlib) in the environment
@@ -42,7 +44,7 @@ If you are using conda, first install the dependencies by running:
 
 And then run the "pip install FastProject" command.
 
-# Installing FastProject in developer mode
+## Installing FastProject in developer mode
 
 We encourage anyone who would like to play around with the code to fork the FastProject repository on Github.
 
