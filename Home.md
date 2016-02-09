@@ -3,7 +3,7 @@
 This is the home for all FastProject documentation.
 
 ## Covered Here
-- Install Instructions
+- [Install Instructions](https://github.com/YosefLab/FastProject/wiki/Install-Instructions)
 - How to run FastProject on your data
     - Input file formats
     - Command-line options
