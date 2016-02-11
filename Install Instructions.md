@@ -2,7 +2,7 @@
 
 FastProject is written in Python 2.7 and has a few dependencies.  To simplify the install process, we have created an install file for each platform that will take care of everything.
 
-- [Linux](https://rawgit.com/YosefLab/FastProject/master/FP_Unix_Install.sh)
+- [Linux](https://rawgit.com/YosefLab/FastProject/master/FP_Linux_Install.sh)
 - [OSX](https://rawgit.com/YosefLab/FastProject/master/FP_OSX_Install.sh)
 - [Windows](https://rawgit.com/YosefLab/FastProject/master/FP_Windows_Install.ps1)
 
@@ -11,7 +11,7 @@ On Linux or OSX, download the install file and place it in the directory where y
     bash FP_OSX_Install.sh
 or
 
-    bash FP_Unix_Install.sh
+    bash FP_Linux_Install.sh
 
 depnding on which installer you downloaded.
 
