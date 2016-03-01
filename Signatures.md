@@ -6,7 +6,7 @@ Alternately, signatures can describe changes in gene expression between two cond
 
 ### Where can I find signatures?
 A great resource for signatuers is the MSigDB, by the Broad Institute
-- [http://software.broadinstitute.org/gsea/msigdb/]{http://software.broadinstitute.org/gsea/msigdb/}
+- [http://software.broadinstitute.org/gsea/msigdb/](http://software.broadinstitute.org/gsea/msigdb/)
 
 By using the "Search Gene Sets" dialog, many signatures can be downloaded at once in the .gmt file format, which can be input directly into FastProject without modification.
 
