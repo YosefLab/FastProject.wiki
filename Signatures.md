@@ -1,15 +1,20 @@
-### Data File
-*Input data matrix of gene expression data for each sample.*
- 
-Text, Tab-delimited matrix with row and column labels
-Rows are genes, columns are samples (cells)
+### What is a Signature?
 
-First row in file is tab-separated list of sample labels
-Then, each following row has:
+A Signature is a set of genes with some common characteristic or function.  For example, the set of genes involved in the process of coagulation.
 
-    <Gene Name> TAB <Expression Value 1> TAB <Expression Value 2> TAB … (etc)
- 
-### Signature File (file extension matters, see below)
+Alternately, signatures can describe changes in gene expression between two conditions.  For example, a signature could describe "When comparing dendritic cells 4 hours post LPS stimulation, Genes A, B, C, D ... are up-regulated and Genes X, Y, Z ... are down-regulated."
+
+### Where can I find signatures?
+A great resource for signatuers is the MSigDB, by the Broad Institute
+- [http://software.broadinstitute.org/gsea/msigdb/]{http://software.broadinstitute.org/gsea/msigdb/}
+
+By using the "Search Gene Sets" dialog, many signatures can be downloaded at once in the .gmt file format, which can be input directly into FastProject without modification.
+
+### Can I create my own signatures?
+
+Yes, you can create your own signatures.  See the section below for information on correctly formatting the signature file.
+
+### Acceptable Signature File Formats(file extension matters, see below)
 *List of gene signatures*
  
 Text, tab-delimited
@@ -68,36 +73,3 @@ Example:
 </tbody>
 </table>
 
-### Precomputed Signature File
-*Covariates for each sample to also evaluate against projections.  This is where you can input information such as time or stimulus or batch*
- 
-Text, Tab-delimited
-
-First line is a tab-separated list of sample labels.  Labels here should match sample labels in the expression data matrix file.
-Each subsequent line contains:
- 
-    <Name> TAB <Signature Type> TAB <Value for sample 1> TAB <Value for sample 2> TAB … etc
- 
-<Signature Type> should be either “numerical” or “factor”
-Numerical signature values must be parse-able to a float.  Factors can be anything (including numbers), and are treated differently with regards to calculating significance of signature/projection pairings.
-
-Example:
-
-<table>
-<thead>
-<tr><th></th><th></th><th>S1</th><th>S2</th><th>S3</th><th>S4</th><th>...</th></tr>
-</thead>
-<tbody>
-<tr><td>Type</td><td>Factor</td><td>Wild</td><td>Wild</td><td>KO</td><td>Wild</td><td>...</td></tr>
-<tr><td>Time</td><td>Numerical</td><td>0</td><td>4</td><td>4</td><td>6</td><td>...</td></tr>
-<tr><td>Cluster</td><td>Factor</td><td>11</td><td>7</td><td>1</td><td>8</td><td>...</td></tr>
-</tbody>
-</table>
- 
-### Housekeeping Genes File
-*List of genes to use as housekeeping genes for the estimation of False-Negative probabilities*
-
-Text file containing one gene name per line
-If omitted, FastProject uses the defaults stored in:
-
-    <FastProject Root>/FastProject/Housekeeping Genes/

@@ -5,7 +5,12 @@ This is the home for all FastProject documentation.
 ## Covered Here
 - [Install Instructions](https://github.com/YosefLab/FastProject/wiki/Install-Instructions)
 - How to run FastProject on your data
-    - [Input file formats](https://github.com/YosefLab/FastProject/wiki/Input-Files)
+    - Required Input Files
+        - [Gene Expression Matrix](https://github.com/YosefLab/FastProject/wiki/Gene-Expression-Matrix)
+        - One of the following:
+            - [Signatures](https://github.com/YosefLab/FastProject/wiki/Signatures)
+            - [Sample Meta-Data (a.k.a "Pre-computed Signatures")](https://github.com/YosefLab/FastProject/wiki/Sample-Meta-Data)
+    - [Other Input files](https://github.com/YosefLab/FastProject/wiki/Other-Input-Files)
     - [Command-line options](https://github.com/YosefLab/FastProject/wiki/Command-Line-Options)
     - [Output files](https://github.com/YosefLab/FastProject/wiki/Output-Files)
 - How to extend FastProject
