@@ -1,6 +1,6 @@
 ## Installing the easy way
 
-FastProject is written in Python 2.7 and has a few dependencies.  To simplify the install process, we have created an install file for each platform that will take care of everything.
+FastProject is written in Python (2.7 or 3.3+) and has a few dependencies.  To simplify the install process, we have created an install file for each platform that will take care of everything.
 
 - [Linux](https://rawgit.com/YosefLab/FastProject/master/FP_Linux_Install.sh)
 - [OSX](https://rawgit.com/YosefLab/FastProject/master/FP_OSX_Install.sh)
@@ -32,11 +32,13 @@ The scripts above are provided for convenience.  In detail, this is what they do
 
 In this way, the installer creates an isolated Python environment just for FastProject.  This ensures that there are no issues with clashing dependencies.  For example, the default Python install on many OSX distributions comes with numpy 1.8 which is not compatible with FastProject and is very difficult to upgrade.
 
-However if you want to install FastProject into an existing Python installation, make sure you are running Python 2.7 and execute
+However if you want to install FastProject into an existing Python installation, just execute
 
     pip install FastProject
 
-Depending on your platform, pip may be unable to successfully install the 'numpy' dependency of FastProject.  For this I recommend using a distribution tool such as 'conda' which comes with Continuum's Miniconda (available free of charge). 
+...and FastProject along with any required dependences (that you don't already have) will be downloaded and installed.
+
+Note: Depending on your platform, pip may be unable to successfully install the 'numpy' dependency of FastProject.  For this I recommend using a distribution tool such as '[Conda](https://conda.pydata.org/docs/)' which comes with Continuum's Miniconda (available free of charge). 
 
 If you are using conda, first install the dependencies by running:
 
