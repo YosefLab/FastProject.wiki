@@ -26,7 +26,7 @@ The scripts above are provided for convenience.  In detail, this is what they do
 
 1. Download the Miniconda utility from Continuum
 2. Create a new Python2 install in the $INSTALL_DIR/FastProject directory
-3. Use conda to install dependences (numpy, scripy, scikit-learn, pandas, matplotlib) in the environment
+3. Use conda to install dependences (numpy, scripy, scikit-learn, pandas) in the environment
 4. Use pip to install FastProject into the environment
 5. Create a separate Scripts folder in this environment, and provide the option to add the *fastproject* executable to your path.
 
@@ -42,7 +42,7 @@ Note: Depending on your platform, pip may be unable to successfully install the 
 
 If you are using conda, first install the dependencies by running:
 
-    conda install numpy scipy matplotlib scikit-learn pandas
+    conda install numpy scipy scikit-learn pandas
 
 And then run the "pip install FastProject" command.
 
