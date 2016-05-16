@@ -69,8 +69,8 @@ For this example, this file will be called `precomputed_signatures.txt`
 
 A preview of `precomputed_signatures.txt`
 ```
-	Type	MGH264_A01	MGH264_A02	MGH264_A03	MGH28_C12	MGH28_D01	MGH28_D03
-Patient	Factor	264	264	264	28	28	28
+        Type    MGH264_A01  MGH264_A02  MGH264_A03  MGH28_C12  MGH28_D01  MGH28_D03
+Patient Factor	264         264         264         28         28         28
 ```
 
 More information on the precomputed-signature file format here: [Sample Meta-Data (a.k.a "Pre-computed Signatures")](https://github.com/YosefLab/FastProject/wiki/Sample-Meta-Data)\*
@@ -81,6 +81,8 @@ Once the required files have been gathered, and FastProject has been installed (
 ```
 fastproject -s tcga_sigs.txt h.all.v5.1.symbols.gmt -p precomputed_signatures expression_matrix
 ```
+
+*For more documentation on command-line options, see this page: [Command-line options](https://github.com/YosefLab/FastProject/wiki/Command-Line-Options)*
 
 ## Opening the results report
 
