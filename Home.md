@@ -13,6 +13,6 @@ This is the home for all FastProject documentation.
     - [Other Input files](https://github.com/YosefLab/FastProject/wiki/Other-Input-Files)
     - [Command-line options](https://github.com/YosefLab/FastProject/wiki/Command-Line-Options)
     - [Output files](https://github.com/YosefLab/FastProject/wiki/Output-Files)
-- How to extend FastProject
+- [How to extend FastProject](https://github.com/YosefLab/FastProject/wiki/Extending-FastProject)
     - [Adding a new projection method](https://github.com/YosefLab/FastProject/wiki/Adding-a-new-projection-method)
     - [Adding a new gene-filter scheme](https://github.com/YosefLab/FastProject/wiki/Adding-a-new-gene-filter-scheme)
