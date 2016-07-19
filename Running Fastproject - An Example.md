@@ -1,8 +1,8 @@
 Here a brief demo of running FastProject on data from [Patel and Tirosh et al 2014](http://www.ncbi.nlm.nih.gov/pubmed/24925914), the example used in the FastProject publication
 
-## Required Files
+## Required Files - Can be downloaded [here](https://github.com/YosefLab/FastProject/wiki/Example-Input-Files)
 
-First gather the expression matrix file - `expression_matrix.txt`.  This can be found in the 'Sample Data' supplementary file attached to the FastProject publication or downloaded directly using accession GSE57872 on the Gene Expression Omnibus. 
+First gather the expression matrix file - `expression_matrix.txt`
 
 The top of the file will look like this:
 ```
