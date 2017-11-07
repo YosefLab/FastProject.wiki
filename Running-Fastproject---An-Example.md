@@ -79,7 +79,7 @@ More information on the precomputed-signature file format here: [Sample Meta-Dat
 Once the required files have been gathered, and FastProject has been installed ([Installation Instructions](https://github.com/YosefLab/FastProject/wiki/Install-Instructions)) the analysis can be run by entering this command in your terminal:
 
 ```
-fastproject -s tcga_sigs.txt h.all.v5.1.symbols.gmt -p precomputed_signatures expression_matrix
+fastproject expression_matrix.txt -s tcga_sigs.txt h.all.v6.1.symbols.gmt -p precomputed_signatures.txt -o results
 ```
 
 *For more documentation on command-line options, see this page: [Command-line options](https://github.com/YosefLab/FastProject/wiki/Command-Line-Options)*
